@@ -48,5 +48,5 @@
 ---
 
 <p align="center">
-  <i>"The best solution to a problem is always SLAVERY."</i>
+  <i>"The best solution to a problem is always <b>SLAVERY</b>"</i>
 </p>
